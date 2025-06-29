@@ -24,14 +24,14 @@
 <p>Обосновать выбор программных ресурсов - это для этого, то для того<p>
 
 ### 4.Резервное копирование:
-<p>tar cvpzf backup.tgz –exclude=/proc –exclude=/lost+found
-–exclude=/backup.tgz –exclude=/mnt –exclude=/sys –exclude=/web / <p>
+`tar cvpzf backup.tgz –exclude=/proc –exclude=/lost+found
+–exclude=/backup.tgz –exclude=/mnt –exclude=/sys –exclude=/web /`
 
 ### 5. Точки восстановления системы:
 <p>Создание точек восстановления системы подразумевается в ОС Windows. В Linux это не предусмотрено, только резервное копирование<p>
 
 ### 6.Создание группы пользователей:
-<p>sudo apt install gnome-system-tools<p>
+`sudo apt install gnome-system-tools`
 <p>Настройки - Пользователи<p>
 <p>Доб. пользователя - Установить пароль сейчас - добавить<p>
 <p>Программа "Пользователи" - Управление группами - Добавить  <p>
